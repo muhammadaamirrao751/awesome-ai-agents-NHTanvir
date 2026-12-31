@@ -7,3 +7,5 @@ pick_when = "You want to check a sale price and saving quickly, for example 25% 
 pricing = "free"
 open_source = false
 self_hostable = false
+
+maintainer = false
